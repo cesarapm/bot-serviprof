@@ -8,9 +8,6 @@ services:
     ports:
       - "3030:9000"
 
-    volumes:
-      - .:/var/www
-
     env_file:
       - .env
 
