@@ -18,7 +18,7 @@ class DatabaseSeeder extends Seeder
         // Seeder de roles y admin
         $this->call([
             RolesAndAdminSeeder::class,
-            DepartmentUsersSeeder::class,
+            // DepartmentUsersSeeder::class,
         ]);
 
         // (Opcional) usuario de prueba

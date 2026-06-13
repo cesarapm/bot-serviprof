@@ -22,8 +22,9 @@ class RolesAndAdminSeeder extends Seeder
         $adminUser = User::firstOrCreate(
             ['email' => 'admin@example.com'],
             [
-                'name'     => 'Cesar Mata',
+                'name'     => 'Administrador',
                 'password' => Hash::make('123123'),
+                'department' => 'administracion', // Asignar a un departamento específico si es necesario
             ]
         );
 

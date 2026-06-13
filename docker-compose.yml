@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
     ports:
-      - "3020:9000"
+      - "3030:9000"
     volumes:
       - .:/var/www
     env_file:
@@ -23,9 +23,9 @@ services:
       context: .
       dockerfile: Dockerfile
     entrypoint: []
-    command: php artisan reverb:start --host=0.0.0.0 --port=8072 --no-interaction
+    command: php artisan reverb:start --host=0.0.0.0 --port=8073 --no-interaction
     ports:
-      - "8072:8072"
+      - "8073:8073"
     env_file:
       - .env
     depends_on:
